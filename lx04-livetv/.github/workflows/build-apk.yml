@@ -1,5 +1,4 @@
 name: Build LX04 LiveTV APK
-
 on:
   push:
     branches: [ main, master ]
