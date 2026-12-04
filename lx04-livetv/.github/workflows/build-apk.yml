@@ -1,7 +1,7 @@
 name: Build LX04 LiveTV APK
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, main ]
   pull_request:
   workflow_dispatch:
 
